@@ -1,0 +1,6 @@
+{"question": "How do I create a virtual environment?", "source": "venv.md"}
+{"question": "How can I leave the virtual environment?", "source": "venv.md"}
+{"question": "How do I save installed package versions?", "source": "pip.md"}
+{"question": "Which command installs from a requirements file?", "source": "pip.md"}
+{"question": "How do I send commits to GitHub?", "source": "git.md"}
+{"question": "Where should I list secrets so they are not committed?", "source": "git.md"}
